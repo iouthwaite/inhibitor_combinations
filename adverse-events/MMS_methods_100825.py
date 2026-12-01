@@ -667,14 +667,6 @@ def JS_WE(inpt):
 
     final_concentrations = opt_w(on_target_values, off_target_values, ot_prior, noise_variance, influence, len(inhibitors), prior_concentrations, on_target_inhibition_threshold, R1, R2, time_lim, lower_lim, upper_lim, single_or_multi, off_target_weights)
     
-    '''
-    ###################################
-    print('HERE')
-    print(on_target_values, final_concentrations)
-    ###################################
-    '''
-    
-    
     on_target_res = make_on_t_dist(on_target_values, final_concentrations, ot_prior, noise_variance, influence, True, single_or_multi)
     off_target_res = make_off_t_dist(off_target_values, final_concentrations, noise_variance, off_target_weights, True)
     
